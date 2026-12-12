@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo así."
+title: "TributIA"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+doi: "10.5281/zenodo.25138813"
+url: "https://fborrasumh.github.io/tributia/"
+repository-code: "https://github.com/fborrasumh/tributia"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Aliaga Agulló"
+    given-names: "Eva"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-2968-2821"
+  - family-names: "Micone"
+    given-names: "María Soledad"
+    affiliation: "Universidad Miguel Hernández de Elche"

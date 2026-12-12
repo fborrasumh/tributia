@@ -1,5 +1,7 @@
 # TributIA
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138813.svg)](https://doi.org/10.5281/zenodo.25138813)
+
 Despacho fiscal simulado para la asignatura **1453 Asesoramiento y Práctica Tributaria** (Grado en Derecho, Universidad Miguel Hernández de Elche). Aplicación web de un solo fichero (`index.html`), sin servidor.
 
 **Usar la app:** https://fborrasumh.github.io/tributia/
@@ -100,7 +102,7 @@ ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002
 
 ## Cómo citar
 
-Borrás Rocher, F., Aliaga Agulló, E. y Micone, M. S. (2026). *TributIA* (v1.0.0) [Software]. (DOI en trámite)
+Borrás Rocher, F., Aliaga Agulló, E. y Micone, M. S. (2026). *TributIA* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25138813
 
 ## Licencia
 
